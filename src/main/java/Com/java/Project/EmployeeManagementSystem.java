@@ -119,9 +119,15 @@ public class EmployeeManagementSystem {
                  System.out.println(" Invalid choice!");
                  return;
              }
-        System.out.println("\n-----Eployee Details -----");
+        System.out.println("\n-----Employee Details -----");
              emp.displayDetails();
 
              sc.close();
     }
 }
+
+
+
+
+
+
